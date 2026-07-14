@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albion Trade Tracker</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="/css/design-system.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+  <div id="app">
+    <header id="app-header"></header>
+    <main id="app-content">
+      <div class="loading-screen">
+        <i data-lucide="loader-2" class="loading-icon spin"></i>
+        <p class="loading-text">Loading market data...</p>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-container" aria-live="polite"></div>
+
+  <script src="/js/config.js?v=2"></script>
+  <script src="/js/api.js?v=2"></script>
+  <script src="/js/router.js?v=2"></script>
+  <script src="/js/components/header.js?v=2"></script>
+  <script src="/js/components/price-chart.js?v=2"></script>
+  <script src="/js/components/data-table.js?v=2"></script>
+  <script src="/js/components/city-compare.js?v=2"></script>
+  <script src="/js/pages/dashboard.js?v=2"></script>
+  <script src="/js/pages/market.js?v=2"></script>
+  <script src="/js/pages/profit.js?v=2"></script>
+  <script src="/js/pages/gold.js?v=2"></script>
+  <script src="/js/pages/blackmarket.js?v=2"></script>
+  <script src="/js/pages/refining.js?v=2"></script>
+  <script src="/js/pages/transport.js?v=2"></script>
+  <script src="/js/pages/guide.js?v=2"></script>
+  <script src="/js/pages/settings.js?v=2"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      AppRouter.init();
+    });
+  </script>
+</body>
+</html>

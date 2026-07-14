@@ -1,0 +1,123 @@
+:root {
+  /* Albion Online Medieval Palette */
+  --color-bg-base: #0B0E14;
+  --color-bg-surface: #141822;
+  --color-bg-surface-elevated: #1F2533;
+  --color-bg-overlay: rgba(11, 14, 20, 0.7);
+
+  --color-text-primary: #E2E8F0;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #64748B;
+
+  --color-brand-primary: #D4AF37; /* Gold */
+  --color-brand-primary-hover: #F2CA44;
+  --color-brand-secondary: #C2410C; /* Amber/Rust */
+
+  --color-border: #2D3748;
+  --color-border-light: #4A5568;
+
+  --color-success: #10B981;
+  --color-error: #EF4444;
+  --color-warning: #F59E0B;
+  --color-info: #3B82F6;
+
+  /* Tier Colors */
+  --tier-1: #9CA3AF; /* Beginner */
+  --tier-2: #D1D5DB; /* Novice */
+  --tier-3: #10B981; /* Journeyman */
+  --tier-4: #3B82F6; /* Adept */
+  --tier-5: #EF4444; /* Expert */
+  --tier-6: #F97316; /* Master */
+  --tier-7: #EAB308; /* Grandmaster */
+  --tier-8: #FDE047; /* Elder */
+
+  /* City Colors */
+  --city-martlock: #3B82F6; /* Blue */
+  --city-bridgewatch: #F59E0B; /* Orange/Sand */
+  --city-lymhurst: #10B981; /* Green */
+  --city-fortsterling: #F3F4F6; /* White/Snow */
+  --city-thetford: #8B5CF6; /* Purple/Swamp */
+  --city-caerleon: #EF4444; /* Red */
+  --city-brecilien: #D946EF; /* Pink/Mystic */
+  --city-blackmarket: #6B7280; /* Grey */
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+
+  /* Spacing & Radii */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  
+  /* Utilities */
+  --transition-fast: 0.15s ease-in-out;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+
+/* Text Utilities */
+.text-muted { color: var(--color-text-muted); }
+.text-gold { color: var(--color-brand-primary); }
+.text-success { color: var(--color-success); }
+.text-error { color: var(--color-error); }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: var(--space-2); }
+.gap-4 { gap: var(--space-4); }
+
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+/* Lucide Icon Base Styling */
+.lucide {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: middle;
+}
